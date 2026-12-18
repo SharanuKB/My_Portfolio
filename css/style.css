@@ -1,0 +1,500 @@
+/* ==============================
+
+Global Styles
+================================ */
+
+:root {
+--bg: #0b1020;
+--panel: #121a2d;
+--text: #edf2ff;
+--muted: #a8b3ca;
+--accent: #7c9cff;
+--line: #27334d;
+}
+
+{
+box-sizing: border-box;
+}
+
+html {
+scroll-behavior: smooth;
+}
+
+body {
+margin: 0;
+background:
+radial-gradient(circle at 85% 5%, #1c2d55 0, transparent 28%),
+var(--bg);
+color: var(--text);
+font: 16px/1.6 Inter, system-ui, Segoe UI, Arial, sans-serif;
+}
+
+a {
+color: inherit;
+text-decoration: none;
+}
+
+.wrap {
+width: min(1080px, 92%);
+margin: auto;
+}
+
+/* ==============================
+2. Header
+================================ */
+
+header {
+display: flex;
+align-items: center;
+justify-content: space-between;
+padding: 22px 0;
+border-bottom: 1px solid var(--line);
+}
+
+.brand {
+font-weight: 800;
+letter-spacing: .4px;
+}
+
+.brand span {
+color: var(--accent);
+}
+
+nav {
+display: flex;
+gap: 22px;
+color: var(--muted);
+font-size: 14px;
+}
+
+nav a:hover,
+.link:hover {
+color: var(--accent);
+}
+
+/* ==============================
+3. Hero Section
+================================ */
+
+.hero {
+display: grid;
+grid-template-columns: 1.5fr .8fr;
+gap: 40px;
+align-items: center;
+padding: 82px 0 70px;
+}
+
+.eyebrow {
+color: var(--accent);
+font-weight: 700;
+letter-spacing: 2px;
+text-transform: uppercase;
+font-size: 12px;
+}
+
+h1 {
+font-size: clamp(12px, 10vw, 40px);
+line-height: 1.06;
+margin: 14px 0 18px;
+letter-spacing: -2px;
+}
+
+h1 span {
+color: var(--accent);
+}
+
+.lead {
+color: var(--muted);
+font-size: 16px;
+max-width: 650px;
+}
+
+/* Buttons */
+
+.actions {
+display: flex;
+gap: 12px;
+flex-wrap: wrap;
+margin-top: 28px;
+}
+
+.btn {
+display: inline-block;
+padding: 11px 18px;
+border-radius: 10px;
+background: var(--accent);
+color: #071020;
+font-weight: 800;
+}
+
+.btn.secondary {
+background: transparent;
+color: var(--text);
+border: 1px solid var(--line);
+}
+
+/* ==============================
+4. Profile Card
+================================ */
+
+.profile {
+position: relative;
+overflow: hidden;
+background: linear-gradient(145deg, #1a2742, #10182a);
+border: 1px solid var(--line);
+border-radius: 22px;
+padding: 26px;
+text-align: center;
+box-shadow: 0 20px 70px #0005;
+}
+
+.profile:before {
+content: "";
+position: absolute;
+inset: -2px;
+border-radius: 22px;
+background: conic-gradient(
+from 0deg,
+transparent 0 55%,
+#7c9cff 70%,
+#b7a2ff 82%,
+transparent 95%
+);
+animation: spin 7s linear infinite;
+opacity: .55;
+z-index: 0;
+}
+
+.profile:after {
+content: "";
+position: absolute;
+inset: 1px;
+border-radius: 21px;
+background: linear-gradient(145deg, #1a2742, #10182a);
+z-index: 0;
+}
+
+.profile > * {
+position: relative;
+z-index: 1;
+}
+
+.photo-wrap {
+width: 150px;
+height: 150px;
+margin: 0 auto 8px;
+display: grid;
+place-items: center;
+position: relative;
+}
+
+.profile img {
+width: 126px;
+height: 126px;
+border-radius: 50%;
+border: 4px solid #829dff;
+object-fit: cover;
+background: #202b45;
+box-shadow: 0 0 0 7px #829dff20, 0 0 24px #829dff66;
+}
+
+.profile h2 {
+margin: 12px 0 2px;
+}
+
+.muted {
+color: var(--muted);
+}
+
+/* Profile Stats */
+
+.stats {
+display: flex;
+justify-content: space-around;
+margin-top: 20px;
+padding-top: 16px;
+border-top: 1px solid var(--line);
+}
+
+.stats strong {
+display: block;
+font-size: 22px;
+}
+
+.stats small {
+color: var(--muted);
+}
+
+/* ==============================
+5. Role Animation
+================================ */
+
+.role-line {
+font-size: clamp(17px, 2.5vw, 22px);
+font-weight: 750;
+color: #cbd7ff;
+min-height: 34px;
+margin-top: 14px;
+}
+
+.role-line span {
+color: var(--accent);
+text-shadow: 0 0 18px #7c9cff88;
+}
+
+.cursor {
+display: inline-block;
+width: 2px;
+height: 1em;
+background: var(--accent);
+vertical-align: -2px;
+margin-left: 3px;
+animation: blink .8s steps(2) infinite;
+}
+
+/* ==============================
+6. Sections
+================================ */
+
+section {
+padding: 34px 0 52px;
+}
+
+.section-title {
+font-size: 28px;
+margin: 0 0 8px;
+}
+
+.section-sub {
+color: var(--muted);
+margin: 0 0 24px;
+}
+
+.about,
+.project,
+.skill {
+background: var(--panel);
+border: 1px solid var(--line);
+border-radius: 16px;
+padding: 22px;
+}
+
+/* ==============================
+7. Skills
+================================ */
+
+.skills {
+display: flex;
+flex-wrap: wrap;
+gap: 10px;
+}
+
+.tag {
+border: 1px solid #344568;
+background: #17233b;
+padding: 8px 13px;
+border-radius: 999px;
+color: #dbe5ff;
+font-size: 14px;
+transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.tag:hover {
+transform: translateY(-5px) scale(1.04);
+box-shadow: 0 8px 22px #7c9cff35;
+}
+
+/* ==============================
+8. Projects
+================================ */
+
+.grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 16px;
+}
+
+.project {
+display: flex;
+flex-direction: column;
+min-height: 205px;
+transition: transform .3s ease, border-color .3s ease, box-shadow .3s ease;
+}
+
+.project:hover {
+transform: translateY(-7px);
+border-color: #708dff;
+box-shadow: 0 16px 35px #0005;
+}
+
+.project h3 {
+margin: 0 0 8px;
+}
+
+.project p {
+color: var(--muted);
+font-size: 14px;
+flex: 1;
+}
+
+.project-meta {
+display: flex;
+gap: 12px;
+flex-wrap: wrap;
+color: #b9c8e8;
+font-size: 12px;
+margin-bottom: 12px;
+}
+
+.link {
+color: var(--accent);
+font-weight: 700;
+font-size: 14px;
+}
+
+/* ==============================
+9. Contact
+================================ */
+
+.contact {
+display: flex;
+gap: 14px;
+flex-wrap: wrap;
+}
+
+/* ==============================
+10. Footer
+================================ */
+
+footer {
+border-top: 1px solid var(--line);
+padding: 24px 0;
+color: var(--muted);
+font-size: 13px;
+}
+
+/* ==============================
+11. GitHub Status
+================================ */
+
+#status {
+color: var(--muted);
+font-size: 14px;
+}
+
+.error {
+color: #ffb7b7;
+}
+
+/* ==============================
+12. Scroll Reveal
+================================ */
+
+.reveal {
+opacity: 0;
+transform: translateY(24px);
+transition: opacity .7s ease, transform .7s ease;
+}
+
+.reveal.visible {
+opacity: 1;
+transform: translateY(0);
+}
+
+/* ==============================
+13. Background Animation
+================================ */
+
+body:before {
+content: "";
+position: fixed;
+inset: 0;
+pointer-events: none;
+z-index: -1;
+background:
+radial-gradient(circle at 15% 30%, #617fff12, transparent 24%),
+radial-gradient(circle at 85% 65%, #a17cff12, transparent 25%);
+animation: bgDrift 12s ease-in-out infinite alternate;
+}
+
+/* Keyframes */
+
+@keyframes spin {
+to {
+transform: rotate(360deg);
+}
+}
+
+@keyframes blink {
+50% {
+opacity: 0;
+}
+}
+
+@keyframes bgDrift {
+from {
+transform: translate3d(-1%, 0, 0);
+}
+
+to {
+    transform: translate3d(1%, 1%, 0);
+}
+
+}
+
+/* ==============================
+14. Responsive Design
+================================ */
+
+@media(max-width: 760px) {
+
+.hero {
+    grid-template-columns: 1fr;
+    padding: 55px 0;
+}
+
+.profile {
+    max-width: 390px;
+}
+
+.grid {
+    grid-template-columns: 1fr 1fr;
+}
+
+nav {
+    gap: 12px;
+}
+
+}
+
+@media(max-width: 500px) {
+
+nav {
+    display: none;
+}
+
+.grid {
+    grid-template-columns: 1fr;
+}
+
+h1 {
+    letter-spacing: -1px;
+}
+
+}
+
+/* ==============================
+15. Accessibility
+================================ */
+
+@media(prefers-reduced-motion: reduce) {
+
+*,
+*:before,
+*:after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+}
+
+}

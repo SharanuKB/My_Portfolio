@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0b1020">
+
+<title>Sharanu | Developer Portfolio</title>
+
+<!-- External CSS -->
+<link rel="stylesheet" href="css/style.css">
+
+<!-- External JavaScript -->
+<script src="js/script.js" defer></script>
+
+</head>
+
+<body>
+
+<div class="wrap">
+
+    <!-- Header -->
+    <header>
+        <a class="brand" href="#">Portfolio<span>.</span></a>
+
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <div class="hero">
+
+            <div>
+                <div class="eyebrow">
+                    B.Tech Information Technology Student
+                </div>
+
+                <h1>Hi, I'm <span>SHARANABASAPPA.</span></h1>
+
+                <div class="role-line">
+                    I'm a <span id="roleText">Software Engineer</span>
+                    <i class="cursor"></i>
+                </div>
+
+                <p class="lead">
+                    I build useful digital experiences, explore new technologies
+                    and turn ideas into practical applications.
+                </p>
+
+                <div class="actions">
+                    <a class="btn" href="#projects">Explore my work</a>
+
+                    <a class="btn secondary"
+                       href="https://github.com/SharanuKB"
+                       target="_blank" rel="noopener">
+                        View GitHub ↗
+                    </a>
+                </div>
+            </div>
+
+            <!-- Profile Card -->
+            <aside class="profile">
+
+                <div class="photo-wrap">
+                    <img id="avatar"
+                         src="https://github.com/SharanuKB.png"
+                         alt="Sharanu's GitHub avatar">
+                </div>
+
+                <h2 id="displayName">SHARANABASAPPA</h2>
+
+                <div class="muted">@SharanuKB</div>
+
+                <div class="stats">
+
+                    <div>
+                        <strong id="reposCount">11</strong>
+                        <small>Repositories</small>
+                    </div>
+
+                    <div>
+                        <strong id="followersCount">1</strong>
+                        <small>Followers</small>
+                    </div>
+
+                    <div>
+                        <strong id="followingCount">1</strong>
+                        <small>Following</small>
+                    </div>
+
+                </div>
+
+            </aside>
+
+        </div>
+
+        <!-- About Section -->
+        <section id="about" class="reveal">
+
+            <h2 class="section-title">About me</h2>
+
+            <p class="section-sub">A little introduction</p>
+
+            <div class="about">
+                I'm a B.Tech Information Technology student focused on
+                Python development and web technologies.
+
+                I enjoy creating responsive websites and practical
+                applications while continuously improving my programming skills.
+            </div>
+
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="reveal">
+
+            <h2 class="section-title">Skills & technologies</h2>
+
+            <p class="section-sub">
+                Technologies I work with and am learning
+            </p>
+
+            <div class="skills">
+
+                <span class="tag">Python</span>
+                <span class="tag">Flask</span>
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">Java</span>
+                <span class="tag">Git</span>
+                <span class="tag">GitHub</span>
+
+            </div>
+
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="reveal">
+
+            <h2 class="section-title">My projects</h2>
+
+            <p class="section-sub">
+                Public repositories from my GitHub profile
+            </p>
+
+            <div id="status">
+                Loading public repositories from GitHub…
+            </div>
+
+            <div class="grid" id="repoGrid"></div>
+
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="reveal">
+
+            <h2 class="section-title">Let's connect</h2>
+
+            <p class="section-sub">
+                Feel free to explore my work or connect with me.
+            </p>
+
+            <div class="contact">
+
+                <a class="btn"
+                   href="https://github.com/SharanuKB"
+                   target="_blank" rel="noopener">
+                    GitHub profile ↗
+                </a>
+
+                <a class="btn secondary"
+                   href="https://github.com/SharanuKB?tab=repositories"
+                   target="_blank" rel="noopener">
+                    All repositories ↗
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        © <span id="year"></span> Sharanu.
+        Built with HTML, CSS & JavaScript.
+    </footer>
+
+</div>
+
+</body>
+</html>
